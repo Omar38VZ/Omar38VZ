@@ -18,7 +18,11 @@ Soy un apacionado desarrollando mi conocimiento Full Stack.
 - ### Diseño/Arquitectura de Software
 - ### Investigación 
 - ### Planeación y alcance
-- ### Pruebas 
+- ### Pruebas
+
+### Github Stats
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Omar38VZ&theme=tokyonight)](https://git.io/streak-stats)
+
 
 ## Acknowledgements
 
